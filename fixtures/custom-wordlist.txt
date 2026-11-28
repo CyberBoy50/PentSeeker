@@ -1,0 +1,5 @@
+# PentSeeker example custom wordlist (one path per line; # = comment)
+/admin
+/.env
+/api/health
+/status

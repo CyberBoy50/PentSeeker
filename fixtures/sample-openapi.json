@@ -1,0 +1,1 @@
+{"info":{"title":"PentSeeker demo API","version":"1.0.0"},"openapi":"3.0.0","paths":{"/api/admin":{"get":{"summary":"Admin panel (should be protected)"}},"/api/users":{"get":{"summary":"List users"}},"/api/users/{id}":{"get":{"summary":"Get one user"}}}}
